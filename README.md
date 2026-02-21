@@ -126,7 +126,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 1. Qu'est-ce que l'Intelligence Artificielle ?
 
 - A) Un robot physique
-- B) Un programme capable d'apprendre à partir de données ✅
+- B) Un programme capable d'apprendre à partir de données 
 - C) Un super ordinateur
 - D) Un jeu vidéo
 
@@ -135,7 +135,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 2. L'IA comprend-elle comme un humain ?
 
 - A) Oui
-- B) Non, elle reconnaît des modèles ✅
+- B) Non, elle reconnaît des modèles 
 - C) Seulement parfois
 - D) Oui si elle est puissante
 
@@ -145,7 +145,7 @@ Invente ta propre IA et réponds à ces questions :
 
 - A) Électricité
 - B) WiFi
-- C) Données ✅
+- C) Données 
 - D) Souris
 
 ---
@@ -153,7 +153,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 4. Plus une IA a d'exemples, en général :
 
 - A) Elle devient moins bonne
-- B) Elle devient meilleure ✅
+- B) Elle devient meilleure 
 - C) Elle s'éteint
 - D) Elle change de langage
 
@@ -162,7 +162,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 5. Si les données sont mauvaises, alors :
 
 - A) L'IA sera meilleure
-- B) L'IA apprendra mal ✅
+- B) L'IA apprendra mal 
 - C) Rien ne change
 - D) Elle devient un virus
 
@@ -171,7 +171,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 6. Dans Quick Draw, l'IA devine ton dessin parce que :
 
 - A) Elle lit ton esprit
-- B) Elle a appris avec des millions de dessins ✅
+- B) Elle a appris avec des millions de dessins 
 - C) Elle voit ton écran
 - D) Elle connaît ton prénom
 
@@ -180,7 +180,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 7. Teachable Machine permet de :
 
 - A) Télécharger des jeux
-- B) Créer et entraîner une mini-IA ✅
+- B) Créer et entraîner une mini-IA 
 - C) Programmer en Java
 - D) Supprimer des virus
 
@@ -189,7 +189,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 8. La différence entre programmation classique et IA :
 
 - A) Aucune
-- B) En IA, les règles sont apprises automatiquement ✅
+- B) En IA, les règles sont apprises automatiquement 
 - C) L'IA n'utilise pas de code
 - D) L'IA ne fait pas d'erreurs
 
@@ -198,7 +198,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 9. Un "modèle" en IA est :
 
 - A) Un robot
-- B) Le résultat de l'entraînement sur des données ✅
+- B) Le résultat de l'entraînement sur des données 
 - C) Une image
 - D) Une base de données
 
@@ -206,7 +206,7 @@ Invente ta propre IA et réponds à ces questions :
 
 ### 10. Après l'entraînement, l'IA fait :
 
-- A) Des prédictions ✅
+- A) Des prédictions 
 - B) Des sauvegardes
 - C) Des mises à jour Windows
 - D) Des virus
@@ -216,7 +216,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 11. Une IA peut-elle se tromper ?
 
 - A) Non
-- B) Oui ✅
+- B) Oui 
 - C) Seulement en maths
 - D) Seulement si Internet coupe
 
@@ -225,7 +225,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 12. Pourquoi une IA peut être biaisée ?
 
 - A) À cause de l'écran
-- B) À cause des données utilisées pour l'entraînement ✅
+- B) À cause des données utilisées pour l'entraînement 
 - C) À cause du clavier
 - D) À cause du WiFi
 
@@ -233,7 +233,7 @@ Invente ta propre IA et réponds à ces questions :
 
 ### 13. L'IA générative peut :
 
-- A) Créer du texte et des images ✅
+- A) Créer du texte et des images 
 - B) Construire des maisons
 - C) Réparer un PC
 - D) Augmenter la RAM
@@ -243,7 +243,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 14. L'IA a-t-elle des émotions ?
 
 - A) Oui
-- B) Non ✅
+- B) Non 
 - C) Parfois
 - D) Seulement si on lui demande
 
@@ -252,7 +252,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 15. Quand une IA recommande une vidéo, elle :
 
 - A) Choisit au hasard
-- B) Analyse tes habitudes ✅
+- B) Analyse tes habitudes 
 - C) Demande à un humain
 - D) Devine
 
@@ -261,7 +261,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 16. Un dataset est :
 
 - A) Un ordinateur
-- B) Un ensemble de données utilisées pour entraîner l'IA ✅
+- B) Un ensemble de données utilisées pour entraîner l'IA 
 - C) Un câble
 - D) Un robot
 
@@ -270,7 +270,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 17. L'étape correcte est :
 
 - A) Modèle → Données → Entraînement
-- B) Données → Entraînement → Modèle → Prédiction ✅
+- B) Données → Entraînement → Modèle → Prédiction 
 - C) Entraînement → Internet → Modèle
 - D) WiFi → IA → Robot
 
@@ -279,7 +279,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 18. Une IA peut savoir si une information est vraie ?
 
 - A) Oui toujours
-- B) Non, elle prédit sans comprendre vraiment ✅
+- B) Non, elle prédit sans comprendre vraiment 
 - C) Oui si elle est récente
 - D) Oui si elle est puissante
 
@@ -288,7 +288,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 19. Partager des informations personnelles avec une IA est :
 
 - A) Toujours sûr
-- B) À éviter ✅
+- B) À éviter 
 - C) Obligatoire
 - D) Recommandé
 
@@ -297,7 +297,7 @@ Invente ta propre IA et réponds à ces questions :
 ### 20. L'élément le plus important pour une IA performante est :
 
 - A) Un écran 4K
-- B) Beaucoup de données pertinentes ✅
+- B) Beaucoup de données pertinentes 
 - C) Une souris rapide
 - D) Un clavier RGB
 
