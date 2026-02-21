@@ -108,3 +108,215 @@ Invente ta propre IA et réponds à ces questions :
 | Que fait-elle ? | |
 | À qui est-elle utile ? | |
 | De quelles données a-t-elle besoin ? | |
+
+
+
+------------
+
+# 🤖 Quiz – Introduction à l'Intelligence Artificielle
+
+> **Niveau :** 14 ans, bases en programmation  
+> **Format :** 20 questions, 4 choix, niveau progressif  
+> ✅ = Bonne réponse
+
+---
+
+## Questions
+
+### 1. Qu'est-ce que l'Intelligence Artificielle ?
+
+- A) Un robot physique
+- B) Un programme capable d'apprendre à partir de données ✅
+- C) Un super ordinateur
+- D) Un jeu vidéo
+
+---
+
+### 2. L'IA comprend-elle comme un humain ?
+
+- A) Oui
+- B) Non, elle reconnaît des modèles ✅
+- C) Seulement parfois
+- D) Oui si elle est puissante
+
+---
+
+### 3. De quoi une IA a-t-elle besoin pour apprendre ?
+
+- A) Électricité
+- B) WiFi
+- C) Données ✅
+- D) Souris
+
+---
+
+### 4. Plus une IA a d'exemples, en général :
+
+- A) Elle devient moins bonne
+- B) Elle devient meilleure ✅
+- C) Elle s'éteint
+- D) Elle change de langage
+
+---
+
+### 5. Si les données sont mauvaises, alors :
+
+- A) L'IA sera meilleure
+- B) L'IA apprendra mal ✅
+- C) Rien ne change
+- D) Elle devient un virus
+
+---
+
+### 6. Dans Quick Draw, l'IA devine ton dessin parce que :
+
+- A) Elle lit ton esprit
+- B) Elle a appris avec des millions de dessins ✅
+- C) Elle voit ton écran
+- D) Elle connaît ton prénom
+
+---
+
+### 7. Teachable Machine permet de :
+
+- A) Télécharger des jeux
+- B) Créer et entraîner une mini-IA ✅
+- C) Programmer en Java
+- D) Supprimer des virus
+
+---
+
+### 8. La différence entre programmation classique et IA :
+
+- A) Aucune
+- B) En IA, les règles sont apprises automatiquement ✅
+- C) L'IA n'utilise pas de code
+- D) L'IA ne fait pas d'erreurs
+
+---
+
+### 9. Un "modèle" en IA est :
+
+- A) Un robot
+- B) Le résultat de l'entraînement sur des données ✅
+- C) Une image
+- D) Une base de données
+
+---
+
+### 10. Après l'entraînement, l'IA fait :
+
+- A) Des prédictions ✅
+- B) Des sauvegardes
+- C) Des mises à jour Windows
+- D) Des virus
+
+---
+
+### 11. Une IA peut-elle se tromper ?
+
+- A) Non
+- B) Oui ✅
+- C) Seulement en maths
+- D) Seulement si Internet coupe
+
+---
+
+### 12. Pourquoi une IA peut être biaisée ?
+
+- A) À cause de l'écran
+- B) À cause des données utilisées pour l'entraînement ✅
+- C) À cause du clavier
+- D) À cause du WiFi
+
+---
+
+### 13. L'IA générative peut :
+
+- A) Créer du texte et des images ✅
+- B) Construire des maisons
+- C) Réparer un PC
+- D) Augmenter la RAM
+
+---
+
+### 14. L'IA a-t-elle des émotions ?
+
+- A) Oui
+- B) Non ✅
+- C) Parfois
+- D) Seulement si on lui demande
+
+---
+
+### 15. Quand une IA recommande une vidéo, elle :
+
+- A) Choisit au hasard
+- B) Analyse tes habitudes ✅
+- C) Demande à un humain
+- D) Devine
+
+---
+
+### 16. Un dataset est :
+
+- A) Un ordinateur
+- B) Un ensemble de données utilisées pour entraîner l'IA ✅
+- C) Un câble
+- D) Un robot
+
+---
+
+### 17. L'étape correcte est :
+
+- A) Modèle → Données → Entraînement
+- B) Données → Entraînement → Modèle → Prédiction ✅
+- C) Entraînement → Internet → Modèle
+- D) WiFi → IA → Robot
+
+---
+
+### 18. Une IA peut savoir si une information est vraie ?
+
+- A) Oui toujours
+- B) Non, elle prédit sans comprendre vraiment ✅
+- C) Oui si elle est récente
+- D) Oui si elle est puissante
+
+---
+
+### 19. Partager des informations personnelles avec une IA est :
+
+- A) Toujours sûr
+- B) À éviter ✅
+- C) Obligatoire
+- D) Recommandé
+
+---
+
+### 20. L'élément le plus important pour une IA performante est :
+
+- A) Un écran 4K
+- B) Beaucoup de données pertinentes ✅
+- C) Une souris rapide
+- D) Un clavier RGB
+
+---
+
+## 📊 Analyse des résultats
+
+| Score | Niveau | Recommandation |
+|-------|--------|----------------|
+| 17–20 | Excellent | Passer aux notions techniques : machine learning, modèles simples |
+| 12–16 | Bien | Consolider la compréhension + pratiquer |
+| 7–11 | Partiel | Revoir les notions fondamentales |
+
+---
+
+## 💡 Questions de réflexion (après le quiz)
+
+1. Quelle question t'a surpris ?
+2. Quelle question était la plus difficile ?
+3. Peux-tu expliquer avec tes mots ce qu'est une IA ?
+
+> Ces questions donnent un meilleur indicateur de compréhension que le score seul.
